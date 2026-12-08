@@ -3,7 +3,7 @@ def my_generator():
         yield i
 
 
-gen=my_generator()
+gen1=my_generator()
 
-for j in gen:
+for j in gen1:
     print(j)
